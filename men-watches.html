@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Watches</title>
+
+<meta charset="UTF-8">
+<meta name="description" content="Main page for website">
+<meta name="keywords" content="main page, watches">
+<meta name="author" content="Mahad Qureshi">
+<meta name="viewport" content="width=device-width, inital-scale=1.0">
+
+<link rel="stylesheet" href="main.css">
+<link rel="icon"  type="image/x-icon" href="Images/clock (2).svg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+</head>
+\
+
+<body>
+<br>
+<div class="header">
+    <a href="history.html">History     </a>
+    <a href="men-watches.html">Men     </a>
+    <a href="index.html"><img class="top-image" src="Images/watch.svg" style="rotate: 0deg;"></a><br>
+    <a href="women-watches.html">Women     </a>
+    <a href="sale.html" style="color: red;">Sale     </a>
+</div>
+<hr>
+
+<div class="swiper">
+    <div class="swiper-wrapper">
+        <div class="swiper-slide">
+            <img class="imageprop" src="Images/men-watch-first.jpg">
+            </div>
+
+        <div class="swiper-slide">
+            <img class="imageprop" src="Images/men-watch-second.jpg">
+            </div>
+        <div class="swiper-slide">
+            <img class="imageprop" src="Images/men-watch-third.jpg">
+            </div>
+    </div>
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+</div>
+
+<br><br><br>
+<div class="container">
+    <div class="categories">
+        <img src="Images/men-watch-first.jpg">
+        <div class="overlay"></div>
+        <a class="text" href="buy-first.html"> Buy</a>
+    </div>
+    <div class="categories">
+        <img src="Images/men-watch-second.jpg">
+        <div class="overlay"></div>
+        <a class="text" href="buy-second.html"> Buy</a>
+    </div>
+    <div class="categories">
+        <img src="Images/men-watch-third.jpg">
+        <div class="overlay"></div>
+        <a class="text" href="buy-third.html"> Buy</a>
+    </div>
+</div>
+
+<div id="footer">
+    <a href="contact.html">Contact        </a>
+        </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+    const swiper = new Swiper('.swiper', {  
+        autoplay: {
+            delay: 3000,
+        },
+direction: 'horizontal',
+loop: true,
+
+pagination: {
+    el: '.swiper-pagination',
+},
+
+navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+},
+});
+</script>
+
+</body>
+</html>
